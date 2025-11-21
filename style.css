@@ -1,0 +1,104 @@
+/* --- Palet Warna Ceria & Font Lucu --- */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    /* BACKGROUND DARI JS: background-color: #ffe0f0; */
+    transition: background-color 0.5s ease; /* Transisi untuk perubahan warna */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 60px; 
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 25px;
+    /* BOX-SHADOW DARI JS: box-shadow: 10px 10px 0px 0px #ff99c8; */
+    /* BORDER DARI JS: border: 3px solid #ff99c8; */
+    width: 90%;
+    max-width: 550px;
+    transition: transform 0.2s, box-shadow 0.5s, border-color 0.5s;
+}
+
+/* ... Gaya h1, input-container, #taskInput, button tetap sama ... */
+
+/* --- Judul Sub-bagian --- */
+h2 {
+    color: #fb5607;
+    border-bottom: 2px solid #8338ec;
+    padding-bottom: 5px;
+    margin-top: 25px;
+    font-size: 1.5em;
+}
+
+/* --- Daftar Tugas yang Menarik --- */
+#taskList, #completedList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li, #completedList li {
+    background-color: #fff0f5; 
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 2px dashed #3a86ff;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 5px 5px 0px 0px #ffbe0b;
+    transition: all 0.3s;
+    cursor: default; /* Ubah cursor agar tidak terlihat seperti bisa diklik seluruhnya */
+}
+
+/* Gaya untuk tugas yang sudah selesai */
+#completedList li {
+    text-decoration: line-through;
+    color: #a0a0a0;
+    background-color: #e9ecef;
+    border: 2px solid #a0a0a0;
+    box-shadow: none;
+    opacity: 0.8;
+}
+
+.task-text {
+    flex-grow: 1;
+    margin-right: 10px;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+/* Penanda Waktu */
+.time-added, .completion-time {
+    font-size: 0.85em;
+    color: #555;
+    margin-left: 10px;
+    font-style: italic;
+    white-space: nowrap; /* Mencegah waktu pecah baris */
+}
+
+/* --- Tombol Aksi --- */
+#taskList li > div, #completedList li > div {
+    display: flex;
+    align-items: center;
+    gap: 5px; /* Jarak antar tombol */
+}
+
+/* Tombol Centang/Selesai BARU */
+.complete-btn {
+    background-color: #06d6a0; /* Hijau Mint */
+    color: white;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-left: 0; /* Hapus margin yang lama */
+}
+
+.complete-btn:hover {
+    background-color: #05b487;
+    transform: scale(1.05);
+}
+
+/* ... Gaya .edit-btn dan .delete-btn tetap sama ... */
